@@ -21,8 +21,8 @@ public interface MgPersonaController {
     @GetMapping("findAll")
     List<MgPersonaResponseDTO> findAll();
 
-    @GetMapping("findById/{id}")
-    MgPersonaResponseDTO findByIdPersona(@PathVariable("id") Long id);
+    @GetMapping("findByIdPersona/{idPersona}")
+    MgPersonaResponseDTO findByIdPersona(@PathVariable("idPersona") Long idPersona);
 
     @PostMapping("create")
     MgPersonaResponseDTO create(@RequestBody MgPersonaRequestDTO request);
