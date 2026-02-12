@@ -39,4 +39,9 @@ public class MgPersonaServiceImpl implements MgPersonaService {
     public void delete(String id) {
         mgPersonaRepository.deleteById(id);
     }
+
+    @Override
+    public MgPersona findByIdPersona(Long idPersona) {
+        return mgPersonaRepository.findByIdPersona(idPersona);
+    }
 }

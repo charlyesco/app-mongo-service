@@ -28,8 +28,8 @@ public class MgPersonaControllerImpl implements MgPersonaController {
     }
 
     @Override
-    public MgPersonaResponseDTO findById(@PathVariable("id") String id) {
-        return mgPersonaMapper.toMgPersonaResponseDTO(mgPersonaService.findById(id));
+    public MgPersonaResponseDTO findByIdPersona(@PathVariable("idPersona") Long idPersona) {
+        return mgPersonaMapper.toMgPersonaResponseDTO(mgPersonaService.findByIdPersona(idPersona));
     }
 
     @Override

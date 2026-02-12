@@ -18,18 +18,18 @@ import com.appmongoservice.api.dto.response.MgPersonaResponseDTO;
 @RequestMapping("/personas")
 public interface MgPersonaController {
 
-    @GetMapping
+    @GetMapping("findAll")
     List<MgPersonaResponseDTO> findAll();
 
-    @GetMapping("/{id}")
-    MgPersonaResponseDTO findById(@PathVariable("id") String id);
+    @GetMapping("findById/{id}")
+    MgPersonaResponseDTO findByIdPersona(@PathVariable("id") Long id);
 
-    @PostMapping
+    @PostMapping("create")
     MgPersonaResponseDTO create(@RequestBody MgPersonaRequestDTO request);
 
-    @PutMapping("/{id}")
+    @PutMapping("update/{id}")
     MgPersonaResponseDTO update(@PathVariable("id") String id, @RequestBody MgPersonaRequestDTO request);
 
-    @DeleteMapping("/{id}")
+    @DeleteMapping("delete/{id}")
     void delete(@PathVariable("id") String id);
 }

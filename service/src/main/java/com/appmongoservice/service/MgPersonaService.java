@@ -11,6 +11,8 @@ public interface MgPersonaService {
 
     MgPersona findById(String id);
 
+    MgPersona findByIdPersona(Long idPersona);
+
     MgPersona update(String id, MgPersona mgPersona);
 
     void delete(String id);
