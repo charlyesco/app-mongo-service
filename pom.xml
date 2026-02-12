@@ -20,7 +20,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <java.version>17</java.version>
     <!-- Dependency versions -->
-    <org.mapstruct.version>1.2.0.Final</org.mapstruct.version>
+    <org.mapstruct.version>1.5.5.Final</org.mapstruct.version>
     <springdoc.openapi.starter>2.0.2</springdoc.openapi.starter>
     <spring-cloud.version>Greenwich.RELEASE</spring-cloud.version>
   </properties>
